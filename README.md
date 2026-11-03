@@ -1,5 +1,9 @@
 # Tasamira open data
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23933050.svg)](https://doi.org/10.5281/zenodo.23933050)
+
+Archived on Zenodo: https://doi.org/10.5281/zenodo.23933050
+
 Datasets behind the research published on [tasamira.com](https://www.tasamira.com/). Every value is an official exchange rate published by a central bank; each row links to the central bank source it was read from.
 
 Snapshot date: **3 November 2026**. All values were retrieved and re-checked against the central bank sources on 2026-11-03.
@@ -59,6 +63,10 @@ Notes on the data:
 | PLN | Narodowy Bank Polski | https://nbp.pl/statystyka-i-sprawozdawczosc/kursy/ |
 | RON | National Bank of Romania | https://www.bnr.ro/23988-cursurile-pietei-valutare-in-format-xml |
 | LKR | Central Bank of Sri Lanka | https://www.cbsl.gov.lk/en/rates-and-indicators/exchange-rates/daily-indicative-exchange-rates |
+
+## Cite as
+
+Tasamira (2026). *Central bank exchange rates over 12 months: tenge, euro and US dollar against 16 currencies (snapshot 2026-11-03)* [Data set]. Zenodo. https://doi.org/10.5281/zenodo.23933050
 
 ## License and attribution
 
