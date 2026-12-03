@@ -1,0 +1,394 @@
+effective_from,rate_id,name_pl,name_en,rate_pct,source,source_url,retrieved_at
+2001-12-01,dep,Stopa depozytowa,NBP deposit rate,7.50,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2002-01-31,dep,Stopa depozytowa,NBP deposit rate,6.50,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2002-04-26,dep,Stopa depozytowa,NBP deposit rate,6.50,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2002-05-30,dep,Stopa depozytowa,NBP deposit rate,6.00,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2002-06-27,dep,Stopa depozytowa,NBP deposit rate,5.50,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2002-08-29,dep,Stopa depozytowa,NBP deposit rate,5.50,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2002-09-26,dep,Stopa depozytowa,NBP deposit rate,5.00,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2002-10-24,dep,Stopa depozytowa,NBP deposit rate,5.00,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2002-11-28,dep,Stopa depozytowa,NBP deposit rate,4.75,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2003-01-30,dep,Stopa depozytowa,NBP deposit rate,4.50,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2003-02-27,dep,Stopa depozytowa,NBP deposit rate,4.50,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2003-03-27,dep,Stopa depozytowa,NBP deposit rate,4.25,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2003-04-25,dep,Stopa depozytowa,NBP deposit rate,4.25,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2003-05-29,dep,Stopa depozytowa,NBP deposit rate,4.00,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2003-06-26,dep,Stopa depozytowa,NBP deposit rate,3.75,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2004-07-01,dep,Stopa depozytowa,NBP deposit rate,4.25,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2004-07-29,dep,Stopa depozytowa,NBP deposit rate,4.50,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2004-08-26,dep,Stopa depozytowa,NBP deposit rate,5.00,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2005-03-31,dep,Stopa depozytowa,NBP deposit rate,4.50,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2005-04-28,dep,Stopa depozytowa,NBP deposit rate,4.00,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2005-06-30,dep,Stopa depozytowa,NBP deposit rate,3.50,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2005-07-28,dep,Stopa depozytowa,NBP deposit rate,3.25,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2005-09-01,dep,Stopa depozytowa,NBP deposit rate,3.00,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2006-02-01,dep,Stopa depozytowa,NBP deposit rate,2.75,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2006-03-01,dep,Stopa depozytowa,NBP deposit rate,2.50,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2007-04-26,dep,Stopa depozytowa,NBP deposit rate,2.75,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2007-06-28,dep,Stopa depozytowa,NBP deposit rate,3.00,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2007-08-30,dep,Stopa depozytowa,NBP deposit rate,3.25,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2007-11-29,dep,Stopa depozytowa,NBP deposit rate,3.50,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2008-01-31,dep,Stopa depozytowa,NBP deposit rate,3.75,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2008-02-28,dep,Stopa depozytowa,NBP deposit rate,4.00,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2008-03-27,dep,Stopa depozytowa,NBP deposit rate,4.25,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2008-06-26,dep,Stopa depozytowa,NBP deposit rate,4.50,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2008-11-27,dep,Stopa depozytowa,NBP deposit rate,4.25,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2008-12-24,dep,Stopa depozytowa,NBP deposit rate,3.50,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2009-01-28,dep,Stopa depozytowa,NBP deposit rate,2.75,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2009-02-26,dep,Stopa depozytowa,NBP deposit rate,2.50,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2009-03-26,dep,Stopa depozytowa,NBP deposit rate,2.25,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2009-06-25,dep,Stopa depozytowa,NBP deposit rate,2.00,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2010-01-01,dep,Stopa depozytowa,NBP deposit rate,2.00,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2011-01-20,dep,Stopa depozytowa,NBP deposit rate,2.25,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2011-04-06,dep,Stopa depozytowa,NBP deposit rate,2.50,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2011-05-12,dep,Stopa depozytowa,NBP deposit rate,2.75,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2011-06-09,dep,Stopa depozytowa,NBP deposit rate,3.00,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2012-05-10,dep,Stopa depozytowa,NBP deposit rate,3.25,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2012-11-08,dep,Stopa depozytowa,NBP deposit rate,3.00,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2012-12-06,dep,Stopa depozytowa,NBP deposit rate,2.75,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2013-01-10,dep,Stopa depozytowa,NBP deposit rate,2.50,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2013-02-07,dep,Stopa depozytowa,NBP deposit rate,2.25,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2013-03-07,dep,Stopa depozytowa,NBP deposit rate,1.75,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2013-05-09,dep,Stopa depozytowa,NBP deposit rate,1.50,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2013-06-06,dep,Stopa depozytowa,NBP deposit rate,1.25,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2013-07-04,dep,Stopa depozytowa,NBP deposit rate,1.00,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2014-10-09,dep,Stopa depozytowa,NBP deposit rate,1.00,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2015-03-05,dep,Stopa depozytowa,NBP deposit rate,0.50,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2020-03-18,dep,Stopa depozytowa,NBP deposit rate,0.50,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2020-04-09,dep,Stopa depozytowa,NBP deposit rate,0.00,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2020-05-29,dep,Stopa depozytowa,NBP deposit rate,0.00,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2021-10-07,dep,Stopa depozytowa,NBP deposit rate,0.00,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2021-11-04,dep,Stopa depozytowa,NBP deposit rate,0.75,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2021-12-09,dep,Stopa depozytowa,NBP deposit rate,1.25,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2022-01-05,dep,Stopa depozytowa,NBP deposit rate,1.75,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2022-02-09,dep,Stopa depozytowa,NBP deposit rate,2.25,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2022-03-09,dep,Stopa depozytowa,NBP deposit rate,3.00,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2022-04-07,dep,Stopa depozytowa,NBP deposit rate,4.00,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2022-05-06,dep,Stopa depozytowa,NBP deposit rate,4.75,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2022-06-09,dep,Stopa depozytowa,NBP deposit rate,5.50,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2022-07-08,dep,Stopa depozytowa,NBP deposit rate,6.00,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2022-09-08,dep,Stopa depozytowa,NBP deposit rate,6.25,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2023-09-07,dep,Stopa depozytowa,NBP deposit rate,5.50,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2023-10-05,dep,Stopa depozytowa,NBP deposit rate,5.25,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2025-05-08,dep,Stopa depozytowa,NBP deposit rate,4.75,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2025-07-03,dep,Stopa depozytowa,NBP deposit rate,4.50,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2025-09-04,dep,Stopa depozytowa,NBP deposit rate,4.25,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2025-10-09,dep,Stopa depozytowa,NBP deposit rate,4.00,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2025-11-06,dep,Stopa depozytowa,NBP deposit rate,3.75,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2025-12-04,dep,Stopa depozytowa,NBP deposit rate,3.50,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2026-03-05,dep,Stopa depozytowa,NBP deposit rate,3.25,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2010-01-01,dys,Stopa dyskontowa weksli,Discount rate,4.00,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2020-03-18,dys,Stopa dyskontowa weksli,Discount rate,1.10,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2020-04-09,dys,Stopa dyskontowa weksli,Discount rate,0.60,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2020-05-29,dys,Stopa dyskontowa weksli,Discount rate,0.12,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2021-10-07,dys,Stopa dyskontowa weksli,Discount rate,0.52,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2021-11-04,dys,Stopa dyskontowa weksli,Discount rate,1.35,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2021-12-09,dys,Stopa dyskontowa weksli,Discount rate,1.85,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2022-01-05,dys,Stopa dyskontowa weksli,Discount rate,2.35,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2022-02-09,dys,Stopa dyskontowa weksli,Discount rate,2.85,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2022-03-09,dys,Stopa dyskontowa weksli,Discount rate,3.60,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2022-04-07,dys,Stopa dyskontowa weksli,Discount rate,4.60,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2022-05-06,dys,Stopa dyskontowa weksli,Discount rate,5.35,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2022-06-09,dys,Stopa dyskontowa weksli,Discount rate,6.10,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2022-07-08,dys,Stopa dyskontowa weksli,Discount rate,6.60,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2022-09-08,dys,Stopa dyskontowa weksli,Discount rate,6.85,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2023-09-07,dys,Stopa dyskontowa weksli,Discount rate,6.10,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2023-10-05,dys,Stopa dyskontowa weksli,Discount rate,5.85,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2025-05-08,dys,Stopa dyskontowa weksli,Discount rate,5.35,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2025-07-03,dys,Stopa dyskontowa weksli,Discount rate,5.10,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2025-09-04,dys,Stopa dyskontowa weksli,Discount rate,4.85,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2025-10-09,dys,Stopa dyskontowa weksli,Discount rate,4.60,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2025-11-06,dys,Stopa dyskontowa weksli,Discount rate,4.35,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2025-12-04,dys,Stopa dyskontowa weksli,Discount rate,4.10,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2026-03-05,dys,Stopa dyskontowa weksli,Discount rate,3.85,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+1998-02-26,lom,Stopa lombardowa,Lombard rate,27.00,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+1998-04-23,lom,Stopa lombardowa,Lombard rate,27.00,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+1998-05-21,lom,Stopa lombardowa,Lombard rate,26.00,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+1998-07-17,lom,Stopa lombardowa,Lombard rate,24.00,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+1998-09-10,lom,Stopa lombardowa,Lombard rate,24.00,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+1998-10-29,lom,Stopa lombardowa,Lombard rate,22.00,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+1998-12-10,lom,Stopa lombardowa,Lombard rate,20.00,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+1999-01-21,lom,Stopa lombardowa,Lombard rate,17.00,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+1999-09-23,lom,Stopa lombardowa,Lombard rate,17.00,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+1999-11-18,lom,Stopa lombardowa,Lombard rate,20.50,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2000-02-24,lom,Stopa lombardowa,Lombard rate,21.50,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2000-08-31,lom,Stopa lombardowa,Lombard rate,23.00,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2001-03-01,lom,Stopa lombardowa,Lombard rate,22.00,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2001-03-29,lom,Stopa lombardowa,Lombard rate,21.00,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2001-06-28,lom,Stopa lombardowa,Lombard rate,19.50,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2001-08-23,lom,Stopa lombardowa,Lombard rate,18.50,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2001-10-26,lom,Stopa lombardowa,Lombard rate,17.00,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2001-11-29,lom,Stopa lombardowa,Lombard rate,15.50,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2001-12-01,lom,Stopa lombardowa,Lombard rate,15.50,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2002-01-31,lom,Stopa lombardowa,Lombard rate,13.50,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2002-04-26,lom,Stopa lombardowa,Lombard rate,12.50,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2002-05-30,lom,Stopa lombardowa,Lombard rate,12.00,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2002-06-27,lom,Stopa lombardowa,Lombard rate,11.50,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2002-08-29,lom,Stopa lombardowa,Lombard rate,10.50,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2002-09-26,lom,Stopa lombardowa,Lombard rate,10.00,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2002-10-24,lom,Stopa lombardowa,Lombard rate,9.00,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2002-11-28,lom,Stopa lombardowa,Lombard rate,8.75,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2003-01-30,lom,Stopa lombardowa,Lombard rate,8.50,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2003-02-27,lom,Stopa lombardowa,Lombard rate,8.00,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2003-03-27,lom,Stopa lombardowa,Lombard rate,7.75,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2003-04-25,lom,Stopa lombardowa,Lombard rate,7.25,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2003-05-29,lom,Stopa lombardowa,Lombard rate,7.00,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2003-06-26,lom,Stopa lombardowa,Lombard rate,6.75,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2004-07-01,lom,Stopa lombardowa,Lombard rate,7.25,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2004-07-29,lom,Stopa lombardowa,Lombard rate,7.50,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2004-08-26,lom,Stopa lombardowa,Lombard rate,8.00,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2005-03-31,lom,Stopa lombardowa,Lombard rate,7.50,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2005-04-28,lom,Stopa lombardowa,Lombard rate,7.00,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2005-06-30,lom,Stopa lombardowa,Lombard rate,6.50,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2005-07-28,lom,Stopa lombardowa,Lombard rate,6.25,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2005-09-01,lom,Stopa lombardowa,Lombard rate,6.00,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2006-02-01,lom,Stopa lombardowa,Lombard rate,5.75,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2006-03-01,lom,Stopa lombardowa,Lombard rate,5.50,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2007-04-26,lom,Stopa lombardowa,Lombard rate,5.75,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2007-06-28,lom,Stopa lombardowa,Lombard rate,6.00,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2007-08-30,lom,Stopa lombardowa,Lombard rate,6.25,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2007-11-29,lom,Stopa lombardowa,Lombard rate,6.50,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2008-01-31,lom,Stopa lombardowa,Lombard rate,6.75,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2008-02-28,lom,Stopa lombardowa,Lombard rate,7.00,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2008-03-27,lom,Stopa lombardowa,Lombard rate,7.25,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2008-06-26,lom,Stopa lombardowa,Lombard rate,7.50,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2008-11-27,lom,Stopa lombardowa,Lombard rate,7.25,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2008-12-24,lom,Stopa lombardowa,Lombard rate,6.50,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2009-01-28,lom,Stopa lombardowa,Lombard rate,5.75,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2009-02-26,lom,Stopa lombardowa,Lombard rate,5.50,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2009-03-26,lom,Stopa lombardowa,Lombard rate,5.25,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2009-06-25,lom,Stopa lombardowa,Lombard rate,5.00,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2010-01-01,lom,Stopa lombardowa,Lombard rate,5.00,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2011-01-20,lom,Stopa lombardowa,Lombard rate,5.25,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2011-04-06,lom,Stopa lombardowa,Lombard rate,5.50,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2011-05-12,lom,Stopa lombardowa,Lombard rate,5.75,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2011-06-09,lom,Stopa lombardowa,Lombard rate,6.00,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2012-05-10,lom,Stopa lombardowa,Lombard rate,6.25,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2012-11-08,lom,Stopa lombardowa,Lombard rate,6.00,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2012-12-06,lom,Stopa lombardowa,Lombard rate,5.75,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2013-01-10,lom,Stopa lombardowa,Lombard rate,5.50,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2013-02-07,lom,Stopa lombardowa,Lombard rate,5.25,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2013-03-07,lom,Stopa lombardowa,Lombard rate,4.75,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2013-05-09,lom,Stopa lombardowa,Lombard rate,4.50,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2013-06-06,lom,Stopa lombardowa,Lombard rate,4.25,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2013-07-04,lom,Stopa lombardowa,Lombard rate,4.00,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2014-10-09,lom,Stopa lombardowa,Lombard rate,3.00,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2015-03-05,lom,Stopa lombardowa,Lombard rate,2.50,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2020-03-18,lom,Stopa lombardowa,Lombard rate,1.50,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2020-04-09,lom,Stopa lombardowa,Lombard rate,1.00,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2020-05-29,lom,Stopa lombardowa,Lombard rate,0.50,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2021-10-07,lom,Stopa lombardowa,Lombard rate,1.00,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2021-11-04,lom,Stopa lombardowa,Lombard rate,1.75,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2021-12-09,lom,Stopa lombardowa,Lombard rate,2.25,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2022-01-05,lom,Stopa lombardowa,Lombard rate,2.75,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2022-02-09,lom,Stopa lombardowa,Lombard rate,3.25,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2022-03-09,lom,Stopa lombardowa,Lombard rate,4.00,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2022-04-07,lom,Stopa lombardowa,Lombard rate,5.00,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2022-05-06,lom,Stopa lombardowa,Lombard rate,5.75,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2022-06-09,lom,Stopa lombardowa,Lombard rate,6.50,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2022-07-08,lom,Stopa lombardowa,Lombard rate,7.00,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2022-09-08,lom,Stopa lombardowa,Lombard rate,7.25,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2023-09-07,lom,Stopa lombardowa,Lombard rate,6.50,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2023-10-05,lom,Stopa lombardowa,Lombard rate,6.25,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2025-05-08,lom,Stopa lombardowa,Lombard rate,5.75,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2025-07-03,lom,Stopa lombardowa,Lombard rate,5.50,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2025-09-04,lom,Stopa lombardowa,Lombard rate,5.25,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2025-10-09,lom,Stopa lombardowa,Lombard rate,5.00,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2025-11-06,lom,Stopa lombardowa,Lombard rate,4.75,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2025-12-04,lom,Stopa lombardowa,Lombard rate,4.50,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2026-03-05,lom,Stopa lombardowa,Lombard rate,4.25,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+1998-02-26,red,Stopa redyskontowa weksli,Rediscount rate,24.50,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+1998-04-23,red,Stopa redyskontowa weksli,Rediscount rate,24.50,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+1998-05-21,red,Stopa redyskontowa weksli,Rediscount rate,23.50,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+1998-07-17,red,Stopa redyskontowa weksli,Rediscount rate,21.50,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+1998-09-10,red,Stopa redyskontowa weksli,Rediscount rate,21.50,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+1998-10-29,red,Stopa redyskontowa weksli,Rediscount rate,20.00,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+1998-12-10,red,Stopa redyskontowa weksli,Rediscount rate,18.25,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+1999-01-21,red,Stopa redyskontowa weksli,Rediscount rate,15.50,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+1999-09-23,red,Stopa redyskontowa weksli,Rediscount rate,15.50,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+1999-11-18,red,Stopa redyskontowa weksli,Rediscount rate,19.00,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2000-02-24,red,Stopa redyskontowa weksli,Rediscount rate,20.00,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2000-08-31,red,Stopa redyskontowa weksli,Rediscount rate,21.50,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2001-03-01,red,Stopa redyskontowa weksli,Rediscount rate,20.50,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2001-03-29,red,Stopa redyskontowa weksli,Rediscount rate,19.50,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2001-06-28,red,Stopa redyskontowa weksli,Rediscount rate,18.00,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2001-08-23,red,Stopa redyskontowa weksli,Rediscount rate,17.00,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2001-10-26,red,Stopa redyskontowa weksli,Rediscount rate,15.50,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2001-11-29,red,Stopa redyskontowa weksli,Rediscount rate,14.00,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2001-12-01,red,Stopa redyskontowa weksli,Rediscount rate,14.00,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2002-01-31,red,Stopa redyskontowa weksli,Rediscount rate,12.00,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2002-04-26,red,Stopa redyskontowa weksli,Rediscount rate,11.00,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2002-05-30,red,Stopa redyskontowa weksli,Rediscount rate,10.50,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2002-06-27,red,Stopa redyskontowa weksli,Rediscount rate,10.00,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2002-08-29,red,Stopa redyskontowa weksli,Rediscount rate,9.00,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2002-09-26,red,Stopa redyskontowa weksli,Rediscount rate,8.50,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2002-10-24,red,Stopa redyskontowa weksli,Rediscount rate,7.75,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2002-11-28,red,Stopa redyskontowa weksli,Rediscount rate,7.50,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2003-01-30,red,Stopa redyskontowa weksli,Rediscount rate,7.25,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2003-02-27,red,Stopa redyskontowa weksli,Rediscount rate,6.75,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2003-03-27,red,Stopa redyskontowa weksli,Rediscount rate,6.50,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2003-04-25,red,Stopa redyskontowa weksli,Rediscount rate,6.25,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2003-05-29,red,Stopa redyskontowa weksli,Rediscount rate,6.00,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2003-06-26,red,Stopa redyskontowa weksli,Rediscount rate,5.75,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2004-07-01,red,Stopa redyskontowa weksli,Rediscount rate,6.25,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2004-07-29,red,Stopa redyskontowa weksli,Rediscount rate,6.50,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2004-08-26,red,Stopa redyskontowa weksli,Rediscount rate,7.00,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2005-03-31,red,Stopa redyskontowa weksli,Rediscount rate,6.50,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2005-04-28,red,Stopa redyskontowa weksli,Rediscount rate,6.00,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2005-06-30,red,Stopa redyskontowa weksli,Rediscount rate,5.50,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2005-07-28,red,Stopa redyskontowa weksli,Rediscount rate,5.25,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2005-09-01,red,Stopa redyskontowa weksli,Rediscount rate,4.75,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2006-02-01,red,Stopa redyskontowa weksli,Rediscount rate,4.50,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2006-03-01,red,Stopa redyskontowa weksli,Rediscount rate,4.25,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2007-04-26,red,Stopa redyskontowa weksli,Rediscount rate,4.50,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2007-06-28,red,Stopa redyskontowa weksli,Rediscount rate,4.75,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2007-08-30,red,Stopa redyskontowa weksli,Rediscount rate,5.00,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2007-11-29,red,Stopa redyskontowa weksli,Rediscount rate,5.25,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2008-01-31,red,Stopa redyskontowa weksli,Rediscount rate,5.50,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2008-02-28,red,Stopa redyskontowa weksli,Rediscount rate,5.75,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2008-03-27,red,Stopa redyskontowa weksli,Rediscount rate,6.00,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2008-06-26,red,Stopa redyskontowa weksli,Rediscount rate,6.25,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2008-11-27,red,Stopa redyskontowa weksli,Rediscount rate,6.00,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2008-12-24,red,Stopa redyskontowa weksli,Rediscount rate,5.25,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2009-01-28,red,Stopa redyskontowa weksli,Rediscount rate,4.50,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2009-02-26,red,Stopa redyskontowa weksli,Rediscount rate,4.25,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2009-03-26,red,Stopa redyskontowa weksli,Rediscount rate,4.00,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2009-06-25,red,Stopa redyskontowa weksli,Rediscount rate,3.75,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2010-01-01,red,Stopa redyskontowa weksli,Rediscount rate,3.75,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2011-01-20,red,Stopa redyskontowa weksli,Rediscount rate,4.00,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2011-04-06,red,Stopa redyskontowa weksli,Rediscount rate,4.25,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2011-05-12,red,Stopa redyskontowa weksli,Rediscount rate,4.50,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2011-06-09,red,Stopa redyskontowa weksli,Rediscount rate,4.75,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2012-05-10,red,Stopa redyskontowa weksli,Rediscount rate,5.00,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2012-11-08,red,Stopa redyskontowa weksli,Rediscount rate,4.75,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2012-12-06,red,Stopa redyskontowa weksli,Rediscount rate,4.50,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2013-01-10,red,Stopa redyskontowa weksli,Rediscount rate,4.25,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2013-02-07,red,Stopa redyskontowa weksli,Rediscount rate,4.00,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2013-03-07,red,Stopa redyskontowa weksli,Rediscount rate,3.50,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2013-05-09,red,Stopa redyskontowa weksli,Rediscount rate,3.25,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2013-06-06,red,Stopa redyskontowa weksli,Rediscount rate,3.00,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2013-07-04,red,Stopa redyskontowa weksli,Rediscount rate,2.75,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2014-10-09,red,Stopa redyskontowa weksli,Rediscount rate,2.25,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2015-03-05,red,Stopa redyskontowa weksli,Rediscount rate,1.75,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2020-03-18,red,Stopa redyskontowa weksli,Rediscount rate,1.05,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2020-04-09,red,Stopa redyskontowa weksli,Rediscount rate,0.55,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2020-05-29,red,Stopa redyskontowa weksli,Rediscount rate,0.11,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2021-10-07,red,Stopa redyskontowa weksli,Rediscount rate,0.51,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2021-11-04,red,Stopa redyskontowa weksli,Rediscount rate,1.30,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2021-12-09,red,Stopa redyskontowa weksli,Rediscount rate,1.80,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2022-01-05,red,Stopa redyskontowa weksli,Rediscount rate,2.30,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2022-02-09,red,Stopa redyskontowa weksli,Rediscount rate,2.80,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2022-03-09,red,Stopa redyskontowa weksli,Rediscount rate,3.55,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2022-04-07,red,Stopa redyskontowa weksli,Rediscount rate,4.55,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2022-05-06,red,Stopa redyskontowa weksli,Rediscount rate,5.30,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2022-06-09,red,Stopa redyskontowa weksli,Rediscount rate,6.05,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2022-07-08,red,Stopa redyskontowa weksli,Rediscount rate,6.55,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2022-09-08,red,Stopa redyskontowa weksli,Rediscount rate,6.80,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2023-09-07,red,Stopa redyskontowa weksli,Rediscount rate,6.05,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2023-10-05,red,Stopa redyskontowa weksli,Rediscount rate,5.80,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2025-05-08,red,Stopa redyskontowa weksli,Rediscount rate,5.30,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2025-07-03,red,Stopa redyskontowa weksli,Rediscount rate,5.05,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2025-09-04,red,Stopa redyskontowa weksli,Rediscount rate,4.80,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2025-10-09,red,Stopa redyskontowa weksli,Rediscount rate,4.55,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2025-11-06,red,Stopa redyskontowa weksli,Rediscount rate,4.30,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2025-12-04,red,Stopa redyskontowa weksli,Rediscount rate,4.05,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2026-03-05,red,Stopa redyskontowa weksli,Rediscount rate,3.80,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+1998-02-26,ref,Stopa referencyjna,Reference rate (minimum money market intervention rate),24.00,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+1998-04-23,ref,Stopa referencyjna,Reference rate (minimum money market intervention rate),23.00,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+1998-05-21,ref,Stopa referencyjna,Reference rate (minimum money market intervention rate),21.50,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+1998-07-17,ref,Stopa referencyjna,Reference rate (minimum money market intervention rate),19.00,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+1998-09-10,ref,Stopa referencyjna,Reference rate (minimum money market intervention rate),18.00,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+1998-10-29,ref,Stopa referencyjna,Reference rate (minimum money market intervention rate),17.00,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+1998-12-10,ref,Stopa referencyjna,Reference rate (minimum money market intervention rate),15.50,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+1999-01-21,ref,Stopa referencyjna,Reference rate (minimum money market intervention rate),13.00,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+1999-09-23,ref,Stopa referencyjna,Reference rate (minimum money market intervention rate),14.00,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+1999-11-18,ref,Stopa referencyjna,Reference rate (minimum money market intervention rate),16.50,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2000-02-24,ref,Stopa referencyjna,Reference rate (minimum money market intervention rate),17.50,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2000-08-31,ref,Stopa referencyjna,Reference rate (minimum money market intervention rate),19.00,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2001-03-01,ref,Stopa referencyjna,Reference rate (minimum money market intervention rate),18.00,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2001-03-29,ref,Stopa referencyjna,Reference rate (minimum money market intervention rate),17.00,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2001-06-28,ref,Stopa referencyjna,Reference rate (minimum money market intervention rate),15.50,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2001-08-23,ref,Stopa referencyjna,Reference rate (minimum money market intervention rate),14.50,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2001-10-26,ref,Stopa referencyjna,Reference rate (minimum money market intervention rate),13.00,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2001-11-29,ref,Stopa referencyjna,Reference rate (minimum money market intervention rate),11.50,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2001-12-01,ref,Stopa referencyjna,Reference rate (minimum money market intervention rate),11.50,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2002-01-31,ref,Stopa referencyjna,Reference rate (minimum money market intervention rate),10.00,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2002-04-26,ref,Stopa referencyjna,Reference rate (minimum money market intervention rate),9.50,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2002-05-30,ref,Stopa referencyjna,Reference rate (minimum money market intervention rate),9.00,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2002-06-27,ref,Stopa referencyjna,Reference rate (minimum money market intervention rate),8.50,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2002-08-29,ref,Stopa referencyjna,Reference rate (minimum money market intervention rate),8.00,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2002-09-26,ref,Stopa referencyjna,Reference rate (minimum money market intervention rate),7.50,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2002-10-24,ref,Stopa referencyjna,Reference rate (minimum money market intervention rate),7.00,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2002-11-28,ref,Stopa referencyjna,Reference rate (minimum money market intervention rate),6.75,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2003-01-30,ref,Stopa referencyjna,Reference rate (minimum money market intervention rate),6.50,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2003-02-27,ref,Stopa referencyjna,Reference rate (minimum money market intervention rate),6.25,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2003-03-27,ref,Stopa referencyjna,Reference rate (minimum money market intervention rate),6.00,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2003-04-25,ref,Stopa referencyjna,Reference rate (minimum money market intervention rate),5.75,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2003-05-29,ref,Stopa referencyjna,Reference rate (minimum money market intervention rate),5.50,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2003-06-26,ref,Stopa referencyjna,Reference rate (minimum money market intervention rate),5.25,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2004-07-01,ref,Stopa referencyjna,Reference rate (minimum money market intervention rate),5.75,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2004-07-29,ref,Stopa referencyjna,Reference rate (minimum money market intervention rate),6.00,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2004-08-26,ref,Stopa referencyjna,Reference rate (minimum money market intervention rate),6.50,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2005-03-31,ref,Stopa referencyjna,Reference rate (minimum money market intervention rate),6.00,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2005-04-28,ref,Stopa referencyjna,Reference rate (minimum money market intervention rate),5.50,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2005-06-30,ref,Stopa referencyjna,Reference rate (minimum money market intervention rate),5.00,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2005-07-28,ref,Stopa referencyjna,Reference rate (minimum money market intervention rate),4.75,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2005-09-01,ref,Stopa referencyjna,Reference rate (minimum money market intervention rate),4.50,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2006-02-01,ref,Stopa referencyjna,Reference rate (minimum money market intervention rate),4.25,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2006-03-01,ref,Stopa referencyjna,Reference rate (minimum money market intervention rate),4.00,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2007-04-26,ref,Stopa referencyjna,Reference rate (minimum money market intervention rate),4.25,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2007-06-28,ref,Stopa referencyjna,Reference rate (minimum money market intervention rate),4.50,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2007-08-30,ref,Stopa referencyjna,Reference rate (minimum money market intervention rate),4.75,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2007-11-29,ref,Stopa referencyjna,Reference rate (minimum money market intervention rate),5.00,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2008-01-31,ref,Stopa referencyjna,Reference rate (minimum money market intervention rate),5.25,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2008-02-28,ref,Stopa referencyjna,Reference rate (minimum money market intervention rate),5.50,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2008-03-27,ref,Stopa referencyjna,Reference rate (minimum money market intervention rate),5.75,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2008-06-26,ref,Stopa referencyjna,Reference rate (minimum money market intervention rate),6.00,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2008-11-27,ref,Stopa referencyjna,Reference rate (minimum money market intervention rate),5.75,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2008-12-24,ref,Stopa referencyjna,Reference rate (minimum money market intervention rate),5.00,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2009-01-28,ref,Stopa referencyjna,Reference rate (minimum money market intervention rate),4.25,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2009-02-26,ref,Stopa referencyjna,Reference rate (minimum money market intervention rate),4.00,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2009-03-26,ref,Stopa referencyjna,Reference rate (minimum money market intervention rate),3.75,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2009-06-25,ref,Stopa referencyjna,Reference rate (minimum money market intervention rate),3.50,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2010-01-01,ref,Stopa referencyjna,Reference rate (minimum money market intervention rate),3.50,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2011-01-20,ref,Stopa referencyjna,Reference rate (minimum money market intervention rate),3.75,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2011-04-06,ref,Stopa referencyjna,Reference rate (minimum money market intervention rate),4.00,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2011-05-12,ref,Stopa referencyjna,Reference rate (minimum money market intervention rate),4.25,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2011-06-09,ref,Stopa referencyjna,Reference rate (minimum money market intervention rate),4.50,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2012-05-10,ref,Stopa referencyjna,Reference rate (minimum money market intervention rate),4.75,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2012-11-08,ref,Stopa referencyjna,Reference rate (minimum money market intervention rate),4.50,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2012-12-06,ref,Stopa referencyjna,Reference rate (minimum money market intervention rate),4.25,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2013-01-10,ref,Stopa referencyjna,Reference rate (minimum money market intervention rate),4.00,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2013-02-07,ref,Stopa referencyjna,Reference rate (minimum money market intervention rate),3.75,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2013-03-07,ref,Stopa referencyjna,Reference rate (minimum money market intervention rate),3.25,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2013-05-09,ref,Stopa referencyjna,Reference rate (minimum money market intervention rate),3.00,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2013-06-06,ref,Stopa referencyjna,Reference rate (minimum money market intervention rate),2.75,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2013-07-04,ref,Stopa referencyjna,Reference rate (minimum money market intervention rate),2.50,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2014-10-09,ref,Stopa referencyjna,Reference rate (minimum money market intervention rate),2.00,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2015-03-05,ref,Stopa referencyjna,Reference rate (minimum money market intervention rate),1.50,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2020-03-18,ref,Stopa referencyjna,Reference rate (minimum money market intervention rate),1.00,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2020-04-09,ref,Stopa referencyjna,Reference rate (minimum money market intervention rate),0.50,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2020-05-29,ref,Stopa referencyjna,Reference rate (minimum money market intervention rate),0.10,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2021-10-07,ref,Stopa referencyjna,Reference rate (minimum money market intervention rate),0.50,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2021-11-04,ref,Stopa referencyjna,Reference rate (minimum money market intervention rate),1.25,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2021-12-09,ref,Stopa referencyjna,Reference rate (minimum money market intervention rate),1.75,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2022-01-05,ref,Stopa referencyjna,Reference rate (minimum money market intervention rate),2.25,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2022-02-09,ref,Stopa referencyjna,Reference rate (minimum money market intervention rate),2.75,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2022-03-09,ref,Stopa referencyjna,Reference rate (minimum money market intervention rate),3.50,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2022-04-07,ref,Stopa referencyjna,Reference rate (minimum money market intervention rate),4.50,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2022-05-06,ref,Stopa referencyjna,Reference rate (minimum money market intervention rate),5.25,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2022-06-09,ref,Stopa referencyjna,Reference rate (minimum money market intervention rate),6.00,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2022-07-08,ref,Stopa referencyjna,Reference rate (minimum money market intervention rate),6.50,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2022-09-08,ref,Stopa referencyjna,Reference rate (minimum money market intervention rate),6.75,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2023-09-07,ref,Stopa referencyjna,Reference rate (minimum money market intervention rate),6.00,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2023-10-05,ref,Stopa referencyjna,Reference rate (minimum money market intervention rate),5.75,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2025-05-08,ref,Stopa referencyjna,Reference rate (minimum money market intervention rate),5.25,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2025-07-03,ref,Stopa referencyjna,Reference rate (minimum money market intervention rate),5.00,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2025-09-04,ref,Stopa referencyjna,Reference rate (minimum money market intervention rate),4.75,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2025-10-09,ref,Stopa referencyjna,Reference rate (minimum money market intervention rate),4.50,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2025-11-06,ref,Stopa referencyjna,Reference rate (minimum money market intervention rate),4.25,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2025-12-04,ref,Stopa referencyjna,Reference rate (minimum money market intervention rate),4.00,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2026-03-05,ref,Stopa referencyjna,Reference rate (minimum money market intervention rate),3.75,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe_archiwum.xml,2026-12-03
+2018-03-01,rorepo,- od środków uzyskanych z tytułu operacji repo i sell-buy-back oraz środków pozyskanych co najmniej na 2 lata,- on funds received from repo and sell-buy-back operations and those acquired for at least 2 years,0.00,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe.xml,2026-12-03
+2026-03-05,rowred,Oprocentowanie środków rezerwy obowiązkowej,Remuneration of holdings of required reserves,3.75,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe.xml,2026-12-03
+2022-03-31,rozwpw,"- od środków złotowych i środków w walutach obcych zgromadzonych na rachunkach bankowych, od środków uzyskanych z tytułu emisji papierów wartościowych","- on zloty funds and foreign currency funds held in bank accounts, on funds received from issuance of securities",3.50,NBP,https://static.nbp.pl/dane/stopy/stopy_procentowe.xml,2026-12-03
